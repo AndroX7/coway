@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coway-indonesia.vercel.app/sitemap.xml
+
+# Disallow admin or internal paths
+Disallow: /api/
+Disallow: /_next/
